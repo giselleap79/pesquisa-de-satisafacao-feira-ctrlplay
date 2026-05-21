@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta http-equiv="X-UA-Compatible" content="ie=edge" />
+    <title>Pesquisa de Satisfação — Feira de Tecnologia</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+
+    <!-- Partículas de fundo -->
+    <div class="particles" id="particles"></div>
+
+    <!-- Card principal -->
+    <div class="card">
+      <div class="logo-area">
+        <span class="logo-icon">🎮</span>
+        <span class="logo-text">CtrlPlay</span>
+      </div>
+
+      <h1>Pesquisa de Satisfação</h1>
+      <p class="subtitle">Feira de Tecnologia</p>
+      <p class="instruction">Selecione uma nota de 1 a 5</p>
+
+      <div class="btn-group">
+        <button class="note-btn" onclick="votar(1)" data-nota="1">
+          <span class="nota-num">1</span>
+          <span class="nota-label">Péssimo</span>
+        </button>
+        <button class="note-btn" onclick="votar(2)" data-nota="2">
+          <span class="nota-num">2</span>
+          <span class="nota-label">Ruim</span>
+        </button>
+        <button class="note-btn" onclick="votar(3)" data-nota="3">
+          <span class="nota-num">3</span>
+          <span class="nota-label">Regular</span>
+        </button>
+        <button class="note-btn" onclick="votar(4)" data-nota="4">
+          <span class="nota-num">4</span>
+          <span class="nota-label">Bom</span>
+        </button>
+        <button class="note-btn" onclick="votar(5)" data-nota="5">
+          <span class="nota-num">5</span>
+          <span class="nota-label">Ótimo</span>
+        </button>
+      </div>
+
+      <p class="total-info">
+        Total de votos: <span id="pessoas" class="highlight">0</span>
+      </p>
+
+      <div class="action-btns">
+        <button class="action-btn sair-btn" onclick="sair()" hidden>
+          ⏻ Sair
+        </button>
+      </div>
+
+      <!-- Painel de resultados (Sempre visível agora) -->
+      <div class="resultado-panel" id="resultado-panel">
+        <h2>📊 Resultados em Tempo Real</h2>
+        <div class="bars" id="bars"></div>
+      </div>
+    </div>
+
+    <!-- Controle de música -->
+    <div class="music-ctrl" id="music-ctrl" title="Música de fundo">
+      <span id="music-icon">🔊</span>
+    </div>
+
+    <!-- Áudios -->
+    <audio id="bg-music" src="background_music.mp3" loop preload="auto"></audio>
+    <audio id="snd-click" src="click.wav" preload="auto"></audio>
+    <audio id="snd-resultado" src="resultado.wav" preload="auto"></audio>
+    <audio id="snd-sair" src="sair.wav" preload="auto"></audio>
+
+    <script src="codigo.js"></script>
+  </body>
+</html>
